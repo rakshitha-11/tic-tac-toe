@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cyber Tic Tac Toe AI</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🤖 Cyber Tic Tac Toe</h1>
+
+    <div class="scoreboard">
+        <div>Player (X): <span id="playerScore">0</span></div>
+        <div>Computer (O): <span id="computerScore">0</span></div>
+        <div>Draws: <span id="drawScore">0</span></div>
+    </div>
+
+    <div id="status">Your Turn (X)</div>
+
+    <div class="board" id="board">
+        <div class="cell" data-index="0"></div>
+        <div class="cell" data-index="1"></div>
+        <div class="cell" data-index="2"></div>
+        <div class="cell" data-index="3"></div>
+        <div class="cell" data-index="4"></div>
+        <div class="cell" data-index="5"></div>
+        <div class="cell" data-index="6"></div>
+        <div class="cell" data-index="7"></div>
+        <div class="cell" data-index="8"></div>
+    </div>
+
+    <button id="restartBtn">Restart Game</button>
+
+    <div class="rules">
+        <h3>📜 Rules</h3>
+        <p>1. Player is X, Computer is O.</p>
+        <p>2. First to align 3 symbols wins.</p>
+        <p>3. Rows, columns, diagonals count.</p>
+        <p>4. If all cells fill without winner → Draw.</p>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
